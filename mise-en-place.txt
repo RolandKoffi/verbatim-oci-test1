@@ -1,0 +1,5 @@
+python -m venv venv && venv\Scripts\activate
+pip install -r requirements.txt
+copy .env.example .env        # puis renseigner API_KEY
+python generate_test_data.py  # créer 50 verbatims de test
+python main.py
